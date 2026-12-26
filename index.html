@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Compte a rebours</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <section class="card" aria-live="polite">
+      <p class="eyebrow">Compte a rebours</p>
+      <h1 id="title">Avant le Nouvel An</h1>
+
+      <div class="countdown" id="countdown">
+        <div class="unit">
+          <strong id="days">00</strong>
+          <span>Jours</span>
+        </div>
+        <div class="separator">:</div>
+        <div class="unit">
+          <strong id="hours">00</strong>
+          <span>Heures</span>
+        </div>
+        <div class="separator">:</div>
+        <div class="unit">
+          <strong id="minutes">00</strong>
+          <span>Minutes</span>
+        </div>
+        <div class="separator">:</div>
+        <div class="unit">
+          <strong id="seconds">00</strong>
+          <span>Secondes</span>
+        </div>
+      </div>
+
+      <p class="target" id="target"></p>
+
+      <form class="controls" id="controls">
+        <label for="target-date">Changer la date</label>
+        <div class="input-row">
+          <input type="datetime-local" id="target-date">
+          <button type="submit">Demarrer</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
